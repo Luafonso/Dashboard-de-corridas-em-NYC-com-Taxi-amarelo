@@ -15,6 +15,11 @@ E algumas métricas,`Total de viagem`,`Média da duração das corridas`,`A méd
 
 Onde mostra os dados das métricas criadas e um gráfico de comparação com a distância de viagem com o valor da corrida de acordo com cada taxista.
 
+## Dados
+
+Devido aos dados CSV serem grandes aqui está o link para download dos dados CSV: https://www.kaggle.com/datasets/elemento/nyc-yellow-taxi-trip-data
+
+Após isso coloque esses dados em uma pasta `data/` com isso o código funcionará normalmente.
 
 
 
