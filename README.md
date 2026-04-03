@@ -1,10 +1,10 @@
-# Dashboard de Viagem em NYC com Táxi amarelo 🚕Dashboard de Viagem em NYC com Táxi amarelo 🚕
+# Dashboard de Viagem em NYC com Táxi amarelo 
 
-Projeto tem o intuito de sem um ETL simples de um arquivo CSV sobre corridas em táxis amarelos em 2025-01.
+Projeto tem o intuito de sem um ETL simples de um arquivo CSV sobre corridas em táxis amarelos em 2025-01. Onde se através de um arquivo CSV se faz uma limpeza de dados baseado em regras de anomalia, e com isso faz métricas e salvo o dataframe limpo em parquet.
 
 ## Extração :game_die: 
 
-Onde o arquivo CSV foi lido pelo programa.
+Contem extração de um arquivo CSV de corrida de taxi amarelo em NYC.
 
 ## Limpeza :broom:
 
